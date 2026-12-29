@@ -1,0 +1,12 @@
+{
+  "name": "second-eye",
+  "description": "Opus 작업을 Gemini 4 Neon이 한 번 더 보게 하는 스킬 모음",
+  "owner": { "name": "fkdldkRhya" },
+  "plugins": [
+    {
+      "name": "second-eye",
+      "source": "./",
+      "description": "처음 셋팅(setup)과 Neon 점검(check)"
+    }
+  ]
+}

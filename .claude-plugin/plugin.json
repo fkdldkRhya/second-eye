@@ -1,0 +1,6 @@
+{
+  "name": "second-eye",
+  "description": "Opus가 요청받은 것만 하도록 처음 셋팅하고, 작업 중간에 Gemini 4 Neon에게 범위와 한글을 점검받는 스킬",
+  "version": "0.1.0",
+  "author": { "name": "fkdldkRhya" }
+}
